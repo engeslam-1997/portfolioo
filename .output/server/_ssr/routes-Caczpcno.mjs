@@ -3,7 +3,7 @@ import { s as performance_default } from "../_libs/h3+rou3+srvx+unenv.mjs";
 import { n as require_jsx_runtime, r as require_react } from "../_libs/react+tanstack__react-query.mjs";
 import { i as useTheme, r as useI18n } from "./i18n-D589BC_L.mjs";
 import { _ as ArrowUpRight, a as Send, c as Phone, d as Menu, f as MapPin, g as Download, h as Languages, i as Sparkles, l as Moon, m as Linkedin, n as X, o as Search, p as Mail, r as Sun, s as Quote, t as lucide_react_exports, u as MessageCircle, v as ArrowRight } from "../_libs/lucide-react.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-BB1KjgB1.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-Caczpcno.js
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
 function useReveal() {
@@ -25,7 +25,8 @@ function useReveal() {
 	}, []);
 }
 var images = {
-	portrait: "/assets/portrait-TR0Ny0kn.jpg",
+	portrait: "/assets/portrait-CsKH_N4O.jpg",
+	portrait1: "/assets/portrait1-TR0Ny0kn.jpg",
 	heroBg: "/assets/hero-bg-DBDuY9Dh.jpg",
 	p1: "/assets/project-1-CP6dHHUp.jpg",
 	p2: "/assets/project-2-BQEbPM95.jpg",
@@ -35,7 +36,11 @@ var images = {
 	p6: "/assets/project-6-BS_q0TC2.jpg",
 	g1: "/assets/gallery-1-C79dy93S.jpg",
 	g2: "/assets/gallery-2-DCcA0o1H.jpg",
-	g3: "/assets/gallery-3-BROO1TtD.jpg"
+	g3: "/assets/gallery-3-BROO1TtD.jpg",
+	new1: "/assets/1-DfXsVtSm.png",
+	new2: "/assets/3-hDEks-EP.png",
+	new3: "/assets/003-DKzlzbsn.png",
+	new4: "/assets/Whisk_9d6c33e484e24c7809d4af22e34ce74ddr-rFK7auUJ.png"
 };
 var profile = {
 	name: {
@@ -600,9 +605,17 @@ var gallery = [
 	images.g2,
 	images.p3,
 	images.g3,
-	images.p5,
+	images.new4,
 	images.p4,
-	images.p2
+	images.p2,
+	images.new1,
+	images.new2,
+	images.new3,
+	images.p6,
+	images.p1,
+	images.g3,
+	images.new1,
+	images.new4
 ];
 var ui = {
 	nav: {
@@ -862,12 +875,12 @@ function About() {
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("h2", {
 					className: "heading-display text-4xl md:text-5xl",
 					children: [
-						"A studio of ",
+						"A ",
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 							className: "italic gold-text",
-							children: "one"
+							children: "single studio"
 						}),
-						", with the depth of a firm."
+						", built with the depth of a full firm."
 					]
 				})]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -1350,6 +1363,11 @@ function Testimonials() {
 }
 function Gallery() {
 	const { lang } = useI18n();
+	const cardRatios = [
+		"aspect-[4/5]",
+		"aspect-[3/4]",
+		"aspect-[16/11]"
+	];
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("section", {
 		className: "section-pad",
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -1374,15 +1392,15 @@ function Gallery() {
 					]
 				})]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: "columns-1 sm:columns-2 lg:columns-3 gap-4 [column-fill:_balance]",
-				children: gallery.map((src, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: "reveal mb-4 break-inside-avoid overflow-hidden rounded-xl bg-secondary group",
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
+				className: "columns-1 sm:columns-2 xl:columns-3 gap-4 [column-fill:_balance]",
+				children: gallery.map((src, i) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: `${cardRatios[i % cardRatios.length]} reveal group relative mb-4 break-inside-avoid overflow-hidden rounded-[1.4rem] border border-white/10 bg-secondary shadow-[0_28px_80px_-34px_rgba(0,0,0,0.55)]`,
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "absolute inset-0 z-10 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 						src,
 						alt: "",
 						loading: "lazy",
-						className: "w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
-					})
+						className: "h-full w-full object-cover transition-all duration-700 group-hover:scale-[1.04] group-hover:brightness-110"
+					})]
 				}, i))
 			})]
 		})

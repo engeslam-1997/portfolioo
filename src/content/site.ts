@@ -6,6 +6,7 @@
 // =====================================================================
 
 import portrait from "@/assets/portrait.jpg";
+import portrait1 from "@/assets/portrait1.jpg";
 import heroBg from "@/assets/hero-bg.jpg";
 import p1 from "@/assets/project-1.jpg";
 import p2 from "@/assets/project-2.jpg";
@@ -16,9 +17,12 @@ import p6 from "@/assets/project-6.jpg";
 import g1 from "@/assets/gallery-1.jpg";
 import g2 from "@/assets/gallery-2.jpg";
 import g3 from "@/assets/gallery-3.jpg";
+import new1 from "@/assets/1.png";
+import new2 from "@/assets/3.png";
+import new3 from "@/assets/003.png";
+import new4 from "@/assets/Whisk_9d6c33e484e24c7809d4af22e34ce74ddr.png";
 
-
-export const images = { portrait, heroBg, p1, p2, p3, p4, p5, p6, g1, g2, g3};
+export const images = { portrait, portrait1, heroBg, p1, p2, p3, p4, p5, p6, g1, g2, g3, new1, new2, new3, new4 };
 
 export const profile = {
   name: { en: "Eslam Abdelaal Hassan", ar: "إسلام عبدالعال حسن" },
@@ -207,7 +211,24 @@ export const testimonials = [
   },
 ];
 
-export const gallery = [images.g1, images.p1, images.g2, images.p3, images.g3, images.p5, images.p4, images.p2,];
+export const gallery = [
+  images.g1,
+  images.p1,
+  images.g2,
+  images.p3,
+  images.g3,
+  images.new4,
+  images.p4,
+  images.p2,
+  images.new1,
+  images.new2,
+  images.new3,
+  images.p6,
+  images.p1,
+  images.g3,
+  images.new1,
+  images.new4,
+];
 
 export const ui = {
   nav: {

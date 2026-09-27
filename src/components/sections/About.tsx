@@ -10,7 +10,7 @@ export function About() {
         <div className="reveal">
           <div className="flex items-center gap-3 mb-6"><span className="hairline" /><span className="eyebrow">01 — About</span></div>
           <h2 className="heading-display text-4xl md:text-5xl">
-            A studio of <span className="italic gold-text">one</span>, with the depth of a firm.
+            A <span className="italic gold-text">single studio</span>, built with the depth of a full firm.
           </h2>
         </div>
         <div className="reveal space-y-6">
