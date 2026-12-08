@@ -15,7 +15,7 @@ import p4 from "@/assets/project-4.jpg";
 import p5 from "@/assets/project-5.jpg";
 import p6 from "@/assets/project-6.jpg";
 import g1 from "@/assets/gallery-1.jpg";
-import g2 from "@/assets/gallery-2.jpg";
+import g2 from "@/assets/gallery-2.png";
 import g3 from "@/assets/gallery-3.jpg";
 import new1 from "@/assets/1.png";
 import new2 from "@/assets/3.png";
